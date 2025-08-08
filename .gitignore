@@ -1,0 +1,34 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# VS Code settings
+.vscode/
+
+# Rider / JetBrains
+.idea/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# dotnet-specific
+*.dbmdl
+*.log
+*.pidb
+*.sln.docstates
+
+# Generated files
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Package manager files
+packages/
+project.lock.json
+project.fragment.lock.json
